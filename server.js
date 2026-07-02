@@ -1,3 +1,4 @@
+require('dotenv').config();
 const express = require('express');
 const nodemailer = require('nodemailer');
 const cors = require('cors');
@@ -11,13 +12,12 @@ app.use(bodyParser.json());
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(express.static(__dirname));
 
-// Mailtrap configuration
+// Gmail SMTP configuration
 const transporter = nodemailer.createTransport({
-    host: "sandbox.smtp.mailtrap.io",
-    port: 25,
+    service: 'gmail',
     auth: {
-        user: "0f706a162521b0",
-        pass: "c8471e26a06463"
+        user: process.env.EMAIL_USER,
+        pass: process.env.EMAIL_PASS
     }
 });
 
@@ -25,8 +25,8 @@ app.post('/submit-form', async(req, res) => {
     const { name, phone, email, message } = req.body;
 
     const mailOptions = {
-        from: '"Portfolio Contact Form" <noreply@example.com>',
-        to: "test@example.com", // Mailtrap captures all emails
+        from: `"Portfolio Contact" <${process.env.EMAIL_USER}>`,
+        to: process.env.EMAIL_USER || "nagasurendrakommalapati@gmail.com", // Receives form submissions
         subject: `New message from ${name}`,
         html: `
             <h3>Contact Details</h3>

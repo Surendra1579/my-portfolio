@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="SURI.css">
+    <style>
+        body {
+            margin-bottom: 50px;
+        }
+
+        .form-message {
+            margin-top: 15px;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .form-message.success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .form-message.error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        #contact .contact-container {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            align-items: center;
+            padding: 20px;
+        }
+
+        #contact .contact-content,
+        #contact .form-container {
+            width: 100%;
+            max-width: 600px;
+        }
+
+        @media (min-width: 768px) {
+            #contact .contact-container {
+                flex-direction: row;
+                justify-content: center;
+                align-items: flex-start;
+            }
+
+            #contact .contact-content,
+            #contact .form-container {
+                width: 48%;
+            }
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="#">KOMMALAPATI NAGA SURENDRA</a>
+        </div>
+        <input type="checkbox" id="click">
+        <label for="click" class="mainicon">
+            <div class="menu">
+                <i class="bi bi-list"></i>
+            </div>
+        </label>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section>
+        <div class="main">
+            <div class="detail">
+                <h1><span>Hi, It's Me</span> <br> I'm <span class="typing-name" style="color:#00E8F8;"></span></h1>
+                <p>I’m Surendra, an aspiring AI/ML Engineer specializing in Artificial Intelligence, Machine Learning,
+                    and Full-Stack Development.
+                    I build intelligent applications using Python, React.js, FastAPI, OpenCV, SQL, and Generative AI
+                    technologies.
+                    My projects include AI-powered document analysis and face recognition-based attendance systems,
+                    reflecting my passion for solving
+                    real-world problems through innovative software solutions.
+                </p>
+                <div class="social">
+                    <a href="https://github.com/surendra9882"><i class="bi bi-github"></i></a>
+                    <a href="https://www.instagram.com/surendrakommalapati"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/nagasurendra-kommalapati"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://www.facebook.com/surendra.kommalapati.3"><i class="bi bi-facebook"></i></a>
+                </div>
+            </div>
+            <div class="images">
+                <img src="My image.jpg" alt="" width="60%">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="Image 2.jpeg" alt="Surendra">
+            </div>
+            <div class="about-details">
+                <p><strong>Name:</strong> KOMMALAPATI NAGA SURENDRA</p>
+                <p><strong>Job Role:</strong> Full Stack Developer</p>
+                <p><strong>Experience:</strong>AI/ML & Full-Stack Projects</p>
+                <p><strong>Address:</strong> [ KANDUKUR,PRAKASAM DISTRICT,ANDHRA PRADESH]</p>
+                <p>
+                    I am an aspiring AI/ML Engineer with a strong foundation in machine learning, data science, and
+                    software engineering.
+                    I enjoy building intelligent applications that solve real-world problems using Artificial
+                    Intelligence, Machine Learning,
+                    and Full-Stack technologies. My work focuses on developing AI-powered solutions, exploring
+                    data-driven insights, and continuously
+                    learning emerging technologies to create impactful software.
+
+                </p>
+                <p>
+                    My journey into Artificial Intelligence and software development began with a curiosity about how
+                    intelligent systems solve real-world
+                    problems. Since then, I have been continuously learning and building projects in AI, Machine
+                    Learning, Generative AI, and Full-Stack Development.
+                    I enjoy exploring emerging technologies, solving complex problems, and creating innovative
+                    applications that deliver meaningful impact.
+
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">Skills</h2>
+
+        <p class="skills-subtitle">
+            A blend of technical expertise and tools I use to build intelligent and scalable
+            web applications and AI-powered solutions.
+        </p>
+
+        <div class="skills-grid">
+
+            <!-- Languages -->
+            <div class="skill-card card-languages">
+                <div class="card-header">
+                    <span class="header-icon-wrapper"><i class="bi bi-code-slash"></i></span>
+                    <h3>Languages</h3>
+                </div>
+                <div class="skills-pill-grid">
+                    <div class="skill-pill">
+                        <i class="devicon-html5-plain colored"></i>
+                        <span>HTML</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-css3-plain colored"></i>
+                        <span>CSS</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-javascript-plain colored"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-python-plain colored"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-mysql-plain colored"></i>
+                        <span>SQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Frontend -->
+            <div class="skill-card card-frontend">
+                <div class="card-header">
+                    <span class="header-icon-wrapper"><i class="bi bi-display"></i></span>
+                    <h3>Frontend</h3>
+                </div>
+                <div class="skills-pill-grid">
+                    <div class="skill-pill">
+                        <i class="devicon-react-original colored"></i>
+                        <span>React.js</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-html5-plain colored"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-css3-plain colored"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-javascript-plain colored"></i>
+                        <span>JavaScript (ES6+)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="skill-card card-backend">
+                <div class="card-header">
+                    <span class="header-icon-wrapper"><i class="bi bi-server"></i></span>
+                    <h3>Backend</h3>
+                </div>
+                <div class="skills-pill-grid">
+                    <div class="skill-pill">
+                        <i class="devicon-nodejs-plain colored"></i>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-express-original"></i>
+                        <span>Express.js</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-python-plain colored"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-fastapi-plain colored"></i>
+                        <span>FastAPI</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Database -->
+            <div class="skill-card card-database">
+                <div class="card-header">
+                    <span class="header-icon-wrapper"><i class="bi bi-database"></i></span>
+                    <h3>Database</h3>
+                </div>
+                <div class="skills-pill-grid">
+                    <div class="skill-pill">
+                        <i class="devicon-mysql-plain colored"></i>
+                        <span>SQL</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-mongodb-plain colored"></i>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools & Platforms -->
+            <div class="skill-card card-tools">
+                <div class="card-header">
+                    <span class="header-icon-wrapper"><i class="bi bi-tools"></i></span>
+                    <h3>Tools & Platforms</h3>
+                </div>
+                <div class="skills-pill-grid">
+                    <div class="skill-pill">
+                        <i class="devicon-git-plain colored"></i>
+                        <span>Git</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-github-original"></i>
+                        <span>GitHub</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-linux-plain"></i>
+                        <span>Linux</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-vscode-plain colored"></i>
+                        <span>VS Code</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI / ML & Libraries -->
+            <div class="skill-card card-aiml">
+                <div class="card-header">
+                    <span class="header-icon-wrapper"><i class="bi bi-brain"></i></span>
+                    <h3>AI / ML & Libraries</h3>
+                </div>
+                <div class="skills-pill-grid">
+                    <div class="skill-pill">
+                        <i class="devicon-python-plain colored"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="devicon-opencv-plain colored"></i>
+                        <span>OpenCV</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="bi bi-stars" style="color: #a855f7;"></i>
+                        <span>Google Gemini API</span>
+                    </div>
+                    <div class="skill-pill">
+                        <i class="bi bi-graph-up" style="color: #ec4899;"></i>
+                        <span>Pandas, NumPy</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Core Strengths section -->
+        <h2 class="section-title core-strengths-title">Core Strengths</h2>
+
+        <div class="strengths-wrapper">
+            <div class="strengths-item strength-clean-code">
+                <div class="strength-icon-circle">
+                    <i class="bi bi-code-slash"></i>
+                </div>
+                <h4>Clean Code</h4>
+                <p>Writing efficient, readable & maintainable code</p>
+            </div>
+
+            <div class="strengths-item strength-problem-solving">
+                <div class="strength-icon-circle">
+                    <i class="bi bi-puzzle"></i>
+                </div>
+                <h4>Problem Solving</h4>
+                <p>Analytical thinking to solve real-world problems</p>
+            </div>
+
+            <div class="strengths-item strength-full-stack">
+                <div class="strength-icon-circle">
+                    <i class="bi bi-lightbulb"></i>
+                </div>
+                <h4>Full Stack Development</h4>
+                <p>End-to-end development of modern web apps</p>
+            </div>
+
+            <div class="strengths-item strength-ai-integration">
+                <div class="strength-icon-circle">
+                    <i class="bi bi-graph-up-arrow"></i>
+                </div>
+                <h4>AI Integration</h4>
+                <p>Building AI-powered features and intelligent solutions</p>
+            </div>
+
+            <div class="strengths-item strength-learning">
+                <div class="strength-icon-circle">
+                    <i class="bi bi-rocket-takeoff"></i>
+                </div>
+                <h4>Continuous Learning</h4>
+                <p>Staying updated with emerging technologies and best practices</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <!-- Project 1 -->
+            <a href="https://github.com/Surendra1579/AI-Documents-Analyser.git" target="_blank" class="project-card">
+                <h3>🤖 AI-Powered Document Analyser</h3>
+
+                <p>
+                    Developed an intelligent document analysis platform that extracts,
+                    summarizes, and answers questions from PDF documents using
+                    Large Language Models and the Google Gemini API.
+                    The system processes documents in real time while significantly
+                    reducing token usage through optimized parsing techniques.
+                </p>
+
+                <h4>Key Features</h4>
+                <ul>
+                    <li>📄 Upload and analyze PDF documents</li>
+                    <li>🤖 AI-powered question answering using Gemini API</li>
+                    <li>📝 Automatic document summarization</li>
+                    <li>🔍 Semantic search across document content</li>
+                    <li>⚡ Optimized parsing for faster processing and reduced API costs</li>
+                    <li>💬 Interactive chat interface for document queries</li>
+                </ul>
+
+                <p><strong>Tech Stack:</strong> Python, FastAPI, Google Gemini API, HTML, CSS, JavaScript</p>
+            </a>
+
+            <!-- Project 2 -->
+            <a href="https://github.com/Surendra1579/Smart-Attendance-System.git" target="_blank" class="project-card">
+                <h3>🎓 Smart Attendance System Using Face Recognition</h3>
+
+                <p>
+                    Built an AI-based attendance management system that automatically
+                    recognizes students' faces and records attendance in real time.
+                    The system improves accuracy, eliminates manual attendance,
+                    and provides detailed attendance reports.
+                </p>
+
+                <h4>Key Features</h4>
+                <ul>
+                    <li>😊 Real-time face detection and recognition</li>
+                    <li>📋 Automatic attendance marking</li>
+                    <li>🛡️ Liveness detection to prevent spoofing</li>
+                    <li>📊 Attendance analytics dashboard</li>
+                    <li>📧 Automated email notifications</li>
+                    <li>📈 Attendance report generation</li>
+                </ul>
+
+                <p><strong>Tech Stack:</strong> Python, OpenCV, Face Recognition, FastAPI, React.js, SQLite</p>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact-container">
+            <div class="contact-content">
+                <h2>Contact Info</h2>
+                <p>If you'd like to get in touch, feel free to reach out via the following channels:</p>
+                <ul>
+                    <li><i class="bi bi-envelope"></i> Email: nagasurendrakommalapati@gmail.com</li>
+                    <li><i class="bi bi-telephone"></i> Phone: +7386405082</li>
+                    <li><i class="bi bi-linkedin"></i> LinkedIn: <a href="https://www.linkedin.com/feed/"
+                            target="_blank">Surendra</a></li>
+                </ul>
+            </div>
+
+            <div class="form-container">
+                <h2>Get in touch</h2>
+                <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="be0ad1d5-1a9c-4fc1-af7c-d465475d55af">
+                    <div class="form-group">
+                        <label for="name">Your Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="number">Your Phone Number:</label>
+                        <input type="tel" id="number" name="phone" placeholder="Your phone number"
+                            pattern="[0-9]{10}|\+[0-9]{1,3} ?[0-9]{1,14}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email Address:</label>
+                        <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message:</label>
+                        <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit">Send Message</button>
+                    </div>
+                    <div id="formMessage" class="form-message hidden"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="SURI.js"></script>
+    <script>
+        // Form Submission Handling
+        document.getElementById('contactForm').addEventListener('submit', async function (event) {
+            event.preventDefault(); // Prevent default form submission
+
+            const form = event.target;
+            const formData = new FormData(form);
+            const formProps = Object.fromEntries(formData);
+            const formMessageDiv = document.getElementById('formMessage');
+
+            formMessageDiv.classList.remove('success', 'error', 'hidden');
+            formMessageDiv.textContent = 'Sending...';
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(formProps),
+                });
+
+                if (response.ok) {
+                    formMessageDiv.classList.add('success');
+                    formMessageDiv.textContent = 'Message sent successfully! We will get back to you soon.';
+                    form.reset(); // Clear the form
+                } else {
+                    const errorData = await response.json();
+                    formMessageDiv.classList.add('error');
+                    formMessageDiv.textContent = `Failed to send message: ${errorData.message || 'Server error'}`;
+                }
+            } catch (error) {
+                formMessageDiv.classList.add('error');
+                formMessageDiv.textContent = 'An error occurred. Please try again later.';
+                console.error('Form submission error:', error);
+            }
+        });
+    </script>
+</body>
+
+</html>
